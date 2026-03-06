@@ -1,13 +1,14 @@
 import React from "react";
 import "./Home.css";
+import myPhoto from "../public/myPhoto.png";
 
 export default function Home() {
   return (
     <div className="home-container">
       <div className="home-content">
         <img
-          src="/src/assets/IMG_4797.jpg"
-          alt="Abdal-Rahman"
+          src={myPhoto}
+          alt="Abdal-Rahman Profile"
           className="profile-photo"
         />
 
